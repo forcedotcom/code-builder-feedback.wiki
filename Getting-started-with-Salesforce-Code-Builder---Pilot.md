@@ -2,7 +2,7 @@ To get access to the Code Builder, please signup for the pilot program by comple
 
 Once your request is approved, you will get an email with Salesforce login credentials to our pilot org.
 
-Login URL: https://trywebide.my.salesforce.com/
+Login URL: https://codebuilder.my.salesforce.com/
 
 After login, go to the app launcher to find and launch "Code Builder" application.
 
