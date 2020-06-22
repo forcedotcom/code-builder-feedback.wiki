@@ -19,5 +19,21 @@ Use the link provided in the Welcome email to install Code Builder.
 
 Developers require access to the org in which Code Builder is installed. Although you can install Code Builder in almost any org, we recommend you install it in an org where your developers already have Salesforce accounts, or one where you want to add developer users.
 
+**Prerequisites:** Set up and deploy a My Domain subdomain in the target org.
+
+1. Click the installation URL in the welcome email.
+2. Provide the installation key, then select Install for All Users.
+2. Click Install.
+4. Grant access to third-party web sites, and click Continue.
+5. When the installation is complete, click Done. Code Builder appears as an installed package.
+
+**See also**
+Salesforce Help: [Set up a My Domain Subdomain](https://help.salesforce.com/articleView?id=domain_name_setup.htm)
+
+# Add Code Builder Users
+Create a user account for any new developers who are going to use Code Builder. If all Code Builder users already have Salesforce accounts, you can skip this step. 
+
+**See also**
+Salesforce Help: [View and Manage Users](https://help.salesforce.com/articleView?id=admin_users.htm)
 
 
