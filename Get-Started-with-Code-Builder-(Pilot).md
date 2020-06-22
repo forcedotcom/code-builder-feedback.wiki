@@ -116,8 +116,24 @@ In the Terminal, run `sfdx force:org:list`.
 === Orgs
      ALIAS  USERNAME                              ORG ID              CONNECTED STATUS
 ───  ─────  ────────────────────────────────────  ──────────────────  ────────────────
-(D)         my-dev-hub@force.com                 00DB0000000c7jiMAA  Connected
-     de1    my-dev-org@de1.com                   00D3h000004aBtBEAU  Connected
-(U)  de2    my-dev-org@de2.com                   00D3h000004aEs9EAE  Connected
+(D)         my-dev-hub@force.com                  00DB0000000c7jiMAA  Connected
+     de1    my-dev-org@de1.com                    00D3h000004aBtBEAU  Connected
+(U)  de2    my-dev-org@de2.com                    00D3h000004aEs9EAE  Connected
 ```
 
+## New to Salesforce Developer Tools?
+
+Are you new to VS Code or Salesforce CLI? Want to know more? Check out these Trailhead modules and user guides.
+
+* [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-vscode-salesforce)
+* [Develop an App with Salesforce CLI and Source Control](https://trailhead.salesforce.com/en/content/learn/projects/develop-app-with-salesforce-cli-and-source-control)
+* [Salesforce Extension for VS Code User Guide](https://developer.salesforce.com/tools/vscode/)
+* [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
+[Salesforce CLI Command Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+[Org Development Model](https://trailhead.salesforce.com/en/content/learn/modules/org-development-model)
+
+# Run into Trouble? Got Feedback?
+
+If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, file an issue in the GitHub repo.  you have two ways to contact us. We want to understand what features and enhancements are important to you. 
+
+Open an issue: https://github.com/forcedotcom/try-code-builder-feedback/issues
