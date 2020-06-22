@@ -104,3 +104,20 @@ For each workspace you create, authorize the orgs you work with using the device
 6. Click the verification URL, then click **Open**.
 7. Paste the device user code, then click **Connect**, click **Allow**, and click **Continue**.
 
+## Verify Your Authorized Orgs
+You can see a list of authorized orgs using either of two methods:
+
+Click the Org Picker.
+<insert image> Where do I need to put the image??
+
+In the Terminal, run `sfdx force:org:list`.
+
+```
+=== Orgs
+     ALIAS  USERNAME                              ORG ID              CONNECTED STATUS
+───  ─────  ────────────────────────────────────  ──────────────────  ────────────────
+(D)         my-dev-hub@force.com                 00DB0000000c7jiMAA  Connected
+     de1    my-dev-org@de1.com                   00D3h000004aBtBEAU  Connected
+(U)  de2    my-dev-org@de2.com                   00D3h000004aEs9EAE  Connected
+```
+
