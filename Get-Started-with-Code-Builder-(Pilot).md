@@ -108,6 +108,8 @@ For each workspace you create, authorize the orgs you work with using the device
 You can see a list of authorized orgs using either of two methods:
 
 Click the Org Picker.
+
+
 ![Click on org name in Org Picker to select an org.](https://github.com/forcedotcom/try-code-builder-feedback/blob/master/images/org-picker.png)
 
 In the Terminal, run `sfdx force:org:list`.
