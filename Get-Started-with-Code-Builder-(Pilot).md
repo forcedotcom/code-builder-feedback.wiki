@@ -58,3 +58,49 @@ The Command Palette provides access to both VS Code and Salesforce Extensions fu
 * Click **Manage** > **Command Palette**
 * From the hamburger menu, select **View** > **Command Palette** 
 
+# Create or Clone a Salesforce DX Project
+A Salesforce DX project has a specific structure for organizing source, and it allows you to use Salesforce Extensions for VS Code and Salesforce CLI to deploy and retrieve changes to and from development orgs and, ultimately, deploy your code to your production org. The project configuration file, `sfdx-project.json`, indicates that the directory is a Salesforce DX project. 
+
+If you have an existing repo that’s a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
+
+**Tip:** Although you can create your projects anywhere, we recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
+
+To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Pallet. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
+
+**See also**
+Salesforce DX Developer Guide: [Project Setup](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_workspace_setup.htm)
+[Salesforce Extensions for VS Code User Guide](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models)
+
+# Open the Project
+Once you create a project or clone a repo, open it to see the files and start your work.
+
+1. From the hamburger menu, select **File** > **Open**.
+2. Indicate the path to the project.
+3. Select the project and click `Enter/Return` (not `OK`).
+
+**Pilot Limitation:** If you select OK, the project doesn’t always open the first time and requires multiple attempts. 
+
+**Tip:** Create browser bookmarks for your key projects so you can go directly to your favorite folders.
+
+# Authenticate an Org
+
+For each workspace you create, authorize the orgs you work with using the device flow. Once your orgs are authorized, you can quickly switch between them.
+
+**Limitations for Pilot:**
+* Don’t authorize a Trailhead Playground. Instead, use a Developer Edition org.
+* Log in to an org before attempting to auth to it using the device flow. The device flow fails if the org isn't currently opened because it can’t identify which org to authorize.
+* Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
+
+1. Log in to the org.
+    a. Open a new tab in the Code Builder browser window, and indicate the appropriate login URL: login.salesforce.com or test.salesforce.com.
+    b. Log in.
+    c. Keep the tabs for the org open.
+2. From the Command Palette, run **SFDX: Authorize an Org**. 
+    These commands assume that you want the org to be the default username. All commands are run against the default org.
+    **Tip:** You can also run the Salesforce CLI command, force:auth:device:login, from the Terminal.
+3. Select a login URL option.
+4. Enter an alias for the org.
+5. Copy the device user code from the Output window. 
+6. Click the verification URL, then click **Open**.
+7. Paste the device user code, then click **Connect**, click **Allow**, and click **Continue**.
+
