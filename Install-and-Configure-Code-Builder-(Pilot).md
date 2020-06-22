@@ -65,7 +65,7 @@ If you have any problems installing or configuring Code Builder, want to provide
 
 If you provided us with your GitHub credentials (by completing this form), enter an issue here:
 
-(https://github.com/forcedotcom/try-code-builder-feedback/issues)
+https://github.com/forcedotcom/try-code-builder-feedback/issues
 
 If you don't have a Github account or don't want one, you can send feedback to the Code Builder Product Manager at `claire.bianchi@salesforce.com`.
 
