@@ -92,9 +92,9 @@ For each workspace you create, authorize the orgs you work with using the device
 * Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
 
 1. Log in to the org.
-    a. Open a new tab in the Code Builder browser window, and indicate the appropriate login URL: login.salesforce.com or test.salesforce.com.
-    b. Log in.
-    c. Keep the tabs for the org open.
+    1. Open a new tab in the Code Builder browser window, and indicate the appropriate login URL: login.salesforce.com or test.salesforce.com.
+    2. Log in.
+    3. Keep the tabs for the org open.
 2. From the Command Palette, run **SFDX: Authorize an Org**. 
     These commands assume that you want the org to be the default username. All commands are run against the default org.
     **Tip:** You can also run the Salesforce CLI command, force:auth:device:login, from the Terminal.
