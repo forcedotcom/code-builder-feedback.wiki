@@ -14,3 +14,10 @@ Here’s the high-level installation workflow.
 5. Assign the CodeBuilder permission set to all Code Builder users.
 
 Use the link provided in the Welcome email to install Code Builder.
+
+# Install the Code Builder Package 
+
+Developers require access to the org in which Code Builder is installed. Although you can install Code Builder in almost any org, we recommend you install it in an org where your developers already have Salesforce accounts, or one where you want to add developer users.
+
+
+
