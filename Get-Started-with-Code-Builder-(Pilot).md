@@ -1,6 +1,6 @@
 Salesforce Code Builder is a web-based integrated development environment that provides all the power and flexibility of Visual Studio Code, Salesforce Extensions for VS Code, and Salesforce CLI in your web browser. Code Builder provides a modern developer experience for all developers, whether you prefer builders or code, or both.
 
-**Note:** We provide Salesforce Code Builder to selected customers through a pilot program that requires agreement to specific terms and conditions. Code Builder is subject to change and isn’t generally available unless or until Salesforce announces its general availability in documentation or in press releases or public statements. We can’t guarantee general availability within any particular time frame or at all. Make your purchase decisions only on the basis of generally available products and features.
+**Note:** We provide Salesforce Code Builder to selected customers through a pilot program that requires agreement to specific terms and conditions. Code Builder is subject to change and isn't generally available unless or until Salesforce announces its general availability in documentation or in press releases or public statements. We can't guarantee general availability within any particular time frame or at all. Make your purchase decisions only on the basis of generally available products and features.
 
 Through Code Builder, access your favorite Salesforce languages and frameworks, such as Apex, Testing and Debuggers, SOQL, Visualforce, Aura, and Lightning Web Components. 
 
@@ -33,7 +33,7 @@ Create or delete your development environments in Workspace Manager. A workspace
 3. Click **Launch**. 
 
 ## Workspace Statuses
-**Tip:** Code Builder automatically saves your work as you go. If you close Code Builder and it goes to a Suspended state, when you navigate back to those files, you’ll see your files in the same state as you left.
+**Tip:** Code Builder automatically saves your work as you go. If you close Code Builder and it goes to a Suspended state, when you navigate back to those files, you'll see your files in the same state as you left.
 
 | Status          | Description           |
 | -------------   |-----------------------|
@@ -42,9 +42,9 @@ Create or delete your development environments in Workspace Manager. A workspace
 | Suspended       |  The development environment is disconnected. Just launch it again to reconnect to your development environment. |
 
 ## Deploy on Save
-**Pilot Limitation:** Don’t turn on Deploy on Save. 
+**Pilot Limitation:** Don't turn on Deploy on Save. 
 
-Code Builder auto-saves your work, by default, every 1000 ms. So, Deploy on Save would likely cause a constant state of deploying or pushing changes to your default org. Although you can turn off Auto Save, we recommended keeping it on so you don’t lose any work if you step away for a bit and your workspace becomes suspended.
+Code Builder auto-saves your work, by default, every 1000 ms. So, Deploy on Save would likely cause a constant state of deploying or pushing changes to your default org. Although you can turn off Auto Save, we recommended keeping it on so you don't lose any work if you step away for a bit and your workspace becomes suspended.
 
 ## Terminal Window
 Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
@@ -61,7 +61,7 @@ The Command Palette provides access to both VS Code and Salesforce Extensions fu
 # Create or Clone a Salesforce DX Project
 A Salesforce DX project has a specific structure for organizing source, and it allows you to use Salesforce Extensions for VS Code and Salesforce CLI to deploy and retrieve changes to and from development orgs and, ultimately, deploy your code to your production org. The project configuration file, `sfdx-project.json`, indicates that the directory is a Salesforce DX project. 
 
-If you have an existing repo that’s a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
+If you have an existing repo that's a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
 
 **Tip:** Although you can create your projects anywhere, we recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
 
@@ -78,7 +78,7 @@ Once you create a project or clone a repo, open it to see the files and start yo
 2. Indicate the path to the project.
 3. Select the project and click `Enter/Return` (not `OK`).
 
-**Pilot Limitation:** If you select OK, the project doesn’t always open the first time and requires multiple attempts. 
+**Pilot Limitation:** If you select OK, the project doesn't always open the first time and requires multiple attempts. 
 
 **Tip:** Create browser bookmarks for your key projects so you can go directly to your favorite folders.
 
@@ -87,8 +87,8 @@ Once you create a project or clone a repo, open it to see the files and start yo
 For each workspace you create, authorize the orgs you work with using the device flow. Once your orgs are authorized, you can quickly switch between them.
 
 **Limitations for Pilot:**
-* Don’t authorize a Trailhead Playground. Instead, use a Developer Edition org.
-* Log in to an org before attempting to auth to it using the device flow. The device flow fails if the org isn't currently opened because it can’t identify which org to authorize.
+* Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
+* Log in to an org before attempting to auth to it using the device flow. The device flow fails if the org isn't currently opened because it can't identify which org to authorize.
 * Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
 
 1. Log in to the org.
