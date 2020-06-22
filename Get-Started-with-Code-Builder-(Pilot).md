@@ -41,3 +41,20 @@ Create or delete your development environments in Workspace Manager. A workspace
 | Running         | The development environment is connected.      |
 | Suspended       |  The development environment is disconnected. Just launch it again to reconnect to your development environment. |
 
+## Deploy on Save
+**Pilot Limitation:** Don’t turn on Deploy on Save. 
+
+Code Builder auto-saves your work, by default, every 1000 ms. So, Deploy on Save would likely cause a constant state of deploying or pushing changes to your default org. Although you can turn off Auto Save, we recommended keeping it on so you don’t lose any work if you step away for a bit and your workspace becomes suspended.
+
+## Terminal Window
+Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
+
+* From the hamburger menu, select **View** > **Terminal**.
+* In the Output tab, select **Salesforce CLI**.
+
+## Command Palette
+The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P):
+* From the keyboard: `Command+Shift+P` (Mac), `Ctrl+Shift+P` (Windows) 
+* Click **Manage** > **Command Palette**
+* From the hamburger menu, select **View** > **Command Palette** 
+
