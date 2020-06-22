@@ -3,9 +3,9 @@ Salesforce Code Builder is a second-generation (2GP) managed package that you ca
 **Available in:** Lightning Experience
 **Available in:** all editions except Essentials
 
-**Note:** We provide Salesforce Code Builder to selected customers through a pilot program that requires agreement to specific terms and conditions. Code Builder is subject to change and isn’t generally available unless or until Salesforce announces its general availability in documentation or in press releases or public statements. We can’t guarantee general availability within any particular time frame or at all. Make your purchase decisions only on the basis of generally available products and features.
+**Note:** We provide Salesforce Code Builder to selected customers through a pilot program that requires agreement to specific terms and conditions. Code Builder is subject to change and isn't generally available unless or until Salesforce announces its general availability in documentation or in press releases or public statements. We can't guarantee general availability within any particular time frame or at all. Make your purchase decisions only on the basis of generally available products and features.
 
-Here’s the high-level installation workflow.
+Here's the high-level installation workflow.
 
 1. Set up and deploy a My Domain subdomain in the target org.
 2. Install Code Builder from the link provided in the Welcome email.
@@ -37,7 +37,7 @@ Create a user account for any new developers who are going to use Code Builder. 
 Salesforce Help: [View and Manage Users](https://help.salesforce.com/articleView?id=admin_users.htm)
 
 # Assign the Code Builder License to Users
-Once you create all Code Builder users in the org, you can assign the license to up to 10 Code Builder users so they can launch and use the app. If you require access to the app, assign yourself a license as well. If you’d like to submit a request for more licenses, contact `claire.bianchi@salesforce.com`.
+Once you create all Code Builder users in the org, you can assign the license to up to 10 Code Builder users so they can launch and use the app. If you require access to the app, assign yourself a license as well. If you'd like to submit a request for more licenses, contact `claire.bianchi@salesforce.com`.
 
 1. From Setup, enter `Installed Packages` in the Quick Find box, then select **Installed Packages**.
 2. Next to Code Builder, click **Manage Licenses**. 
