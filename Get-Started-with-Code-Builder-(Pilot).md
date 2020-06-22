@@ -134,6 +134,6 @@ Are you new to VS Code or Salesforce CLI? Want to know more? Check out these Tra
 
 # Run into Trouble? Got Feedback?
 
-If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, file an issue in the GitHub repo.  you have two ways to contact us. We want to understand what features and enhancements are important to you. 
+If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, file an issue in the GitHub repo. We want to understand what features and enhancements are important to you. 
 
 Open an issue: https://github.com/forcedotcom/try-code-builder-feedback/issues
