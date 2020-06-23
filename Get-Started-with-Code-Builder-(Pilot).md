@@ -70,6 +70,7 @@ To create a basic project from a template for use with org-based development run
 **See also**
 
 Salesforce DX Developer Guide: [Project Setup](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_workspace_setup.htm)
+
 [Salesforce Extensions for VS Code User Guide](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models)
 
 # Open the Project
