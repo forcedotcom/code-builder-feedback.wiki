@@ -28,12 +28,14 @@ Developers require access to the org in which Code Builder is installed. Althoug
 5. When the installation is complete, click Done. Code Builder appears as an installed package.
 
 **See also**
+
 Salesforce Help: [Set up a My Domain Subdomain](https://help.salesforce.com/articleView?id=domain_name_setup.htm)
 
 # Add Code Builder Users
 Create a user account for any new developers who are going to use Code Builder. If all Code Builder users already have Salesforce accounts, you can skip this step. 
 
 **See also**
+
 Salesforce Help: [View and Manage Users](https://help.salesforce.com/articleView?id=admin_users.htm)
 
 # Assign the Code Builder License to Users
@@ -44,6 +46,7 @@ Assign the license to up to 10 Code Builder users so they can launch and use the
 3. Assign the license to the Code Builder users.
 
 **See also**
+
 Salesforce Help: [Assigning Licenses for Installed Packages](https://help.salesforce.com/articleView?id=distribution_assigning_user_licenses.htm)
 
 # Assign the CodeBuilder Permission Set to Users
@@ -55,6 +58,7 @@ Next, assign the CodeBuilder permission set to any non-admin users.
 4. Assign the perm set to all Code Builder users.
 
 **See also**
+
 Salesforce Help: [Manage Permission Set Assignments](https://help.salesforce.com/articleView?id=perm_sets_manage_assignments.htm)
 
 # Inform Your Developers
@@ -69,7 +73,8 @@ https://github.com/forcedotcom/try-code-builder-feedback/issues
 
 If you don't have a Github account or don't want one, you can send feedback to the Code Builder Product Manager at `claire.bianchi@salesforce.com`.
 
-# Next Steps 
+# Next Steps
+ 
 Get Started with Code Builder (requires a GitHub account with access to the GitHub repo)
 
 
