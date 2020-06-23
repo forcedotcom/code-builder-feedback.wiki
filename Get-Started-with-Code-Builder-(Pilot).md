@@ -68,6 +68,7 @@ If you have an existing repo that's a Salesforce DX project, add the source file
 To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Pallet. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
 
 **See also**
+
 Salesforce DX Developer Guide: [Project Setup](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_workspace_setup.htm)
 [Salesforce Extensions for VS Code User Guide](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models)
 
