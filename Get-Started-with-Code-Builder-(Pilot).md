@@ -117,14 +117,14 @@ You can see a list of authorized orgs using either of two methods:
 
 * In the Terminal, run `sfdx force:org:list`.
 
-```
+    ```
 === Orgs
      ALIAS  USERNAME                              ORG ID              CONNECTED STATUS
 ───  ─────  ────────────────────────────────────  ──────────────────  ────────────────
 (D)         my-dev-hub@force.com                  00DB0000000c7jiMAA  Connected
      de1    my-dev-org@de1.com                    00D3h000004aBtBEAU  Connected
 (U)  de2    my-dev-org@de2.com                    00D3h000004aEs9EAE  Connected
-```
+    ```
 
 ## New to Salesforce Developer Tools?
 
