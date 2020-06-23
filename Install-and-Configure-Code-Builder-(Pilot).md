@@ -76,7 +76,7 @@ If you don't have a Github account or don't want one, you can send feedback to t
 
 # Next Steps
  
-Get Started with Code Builder
+[Get Started with Code Builder](https://github.com/forcedotcom/try-code-builder-feedback/wiki/Get-Started-with-Code-Builder-(Pilot))
 
 
 
