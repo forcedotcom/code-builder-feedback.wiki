@@ -20,7 +20,7 @@ Here is a high-level developer workflow. During the pilot, we'd like to hear fee
 2. Create or clone a Salesforce DX project
 3. Authorize your orgs using the device flow
 4. Create a branch
-5. Code!
+5. Create new code or update existing files
 6. Push changes to a test org
 7. Push changes to your source control system
 8. Deploy your changes to a sandbox or production environment
