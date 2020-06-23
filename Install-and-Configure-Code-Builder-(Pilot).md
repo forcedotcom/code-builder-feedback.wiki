@@ -76,7 +76,7 @@ If you don't have a Github account or don't want one, you can send feedback to t
 
 # Next Steps
  
-Get Started with Code Builder (requires a GitHub account with access to the GitHub repo)
+Get Started with Code Builder
 
 
 
