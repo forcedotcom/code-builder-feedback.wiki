@@ -29,11 +29,11 @@ Here is a high-level developer workflow. During the pilot, we'd like to hear fee
 Create or delete your development environments in Workspace Manager. A workspace is a complete development environment hosted in the cloud that is already set up for you.
 
 1. Click **New Workspace**.
-2. Enter a unique and descriptive name that reflects the purpose of your project, then click **Create**. The status changes to `Provisioning` and is completely created when you see a status of `Running`.
+2. Enter a unique and descriptive name that reflects the purpose of your project, then click **Create**. The status changes from `Provisioning` to `Running` once the workspace is completely created.
 3. Click **Launch**. 
 
 ## Workspace Statuses
-**Tip:** Code Builder automatically saves your work as you go. If you close Code Builder and come back, your workspace is in a Suspended state. When you launch it and navigate back to those files, you see your files in the same state as you left.
+**Tip:** Code Builder automatically saves your work as you go. When you close Code Builder and come back, your workspace is in a Suspended state. If you relaunch Code Builder, you see your files in the same state as you left them.
 
 | Status          | Description           |
 | -------------   |-----------------------|
@@ -41,16 +41,10 @@ Create or delete your development environments in Workspace Manager. A workspace
 | Running         | The development environment is connected.      |
 | Suspended       |  The development environment is disconnected. Just launch it again to reconnect to your development environment. |
 
-## Deploy on Save
-**Pilot Limitation:** Don't turn on Deploy on Save. 
+## Keep Auto Save Turned On, Deploy on Save Turned Off
+**Pilot Limitation:** Keep **Auto Save** turned on, but make sure **Deploy on Save** is turned off during the pilot. 
 
-Code Builder auto-saves your work, by default, every 1000 ms. So, Deploy on Save would likely cause a constant state of deploying or pushing changes to your default org. Although you can turn off Auto Save, we recommended keeping it on so you don't lose any work if you step away for a bit and your workspace becomes suspended.
-
-## Terminal Window
-Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
-
-* From the hamburger menu, select **View** > **Terminal**.
-* In the Output tab, select **Salesforce CLI**.
+Code Builder auto-saves your work, by default, every 1000 ms. We recommended keeping Auto Save on so you don't lose any work if you step away for a bit and your workspace becomes suspended. If you turn on Deploy on Save, it would likely cause a constant state of deploying or pushing changes to your default org.  
 
 ## Command Palette
 The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P):
@@ -58,12 +52,18 @@ The Command Palette provides access to both VS Code and Salesforce Extensions fu
 * Click **Manage** > **Command Palette**
 * From the hamburger menu, select **View** > **Command Palette** 
 
+## Terminal Window
+Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
+
+* From the hamburger menu, select **View** > **Terminal**.
+* In the Output tab, select **Salesforce CLI**.
+
 # Create or Clone a Salesforce DX Project
 A Salesforce DX project has a specific structure for organizing source, and it allows you to use Salesforce Extensions for VS Code and Salesforce CLI to deploy and retrieve changes to and from development orgs and, ultimately, deploy your code to your production org. The project configuration file, `sfdx-project.json`, indicates that the directory is a Salesforce DX project. 
 
 If you have an existing repo that's a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
 
-**Tip:** Although you can create your projects anywhere, we recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
+**Tip:** We recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
 
 To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Palette. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
 
@@ -85,7 +85,7 @@ Once you create a project or clone a repo, open it to see the files and start yo
 
 # Authorize Your Org
 
-For each workspace you create, authorize the orgs you work with using the device flow. Once your orgs are authorized, you can quickly switch between them.
+For each workspace you create, authorize the orgs you work with using the device flow. The device flow enables you to connect to an org from your remote development environment (workspace) using a device code. Once your orgs are authorized, you can quickly switch between them.
 
 **Pilot Limitations:**
 * Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
@@ -97,8 +97,8 @@ For each workspace you create, authorize the orgs you work with using the device
     2. Log in.
     3. Keep the tabs for the org open.
 2. From the Command Palette, run **SFDX: Authorize an Org**. 
-    This command assumes that you want the org to be the default username. All commands are run against the default org.
-   
+    This command sets the authenticated org as the default username that all commands run against.
+ 
      **Tip:** You can also run the Salesforce CLI command, `force:auth:device:login`, from the Terminal.
 
 3. Select a login URL option.
