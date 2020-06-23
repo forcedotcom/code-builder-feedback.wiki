@@ -23,10 +23,10 @@ Developers require access to the org in which Code Builder is installed. Althoug
 **Prerequisites:** Set up and deploy a My Domain subdomain in the target org.
 
 1. Click the installation URL in the welcome email.
-2. Provide the installation key, then select Install for All Users.
-2. Click Install.
-4. Grant access to third-party web sites, and click Continue.
-5. When the installation is complete, click Done. Code Builder appears as an installed package.
+2. Provide the installation key, then select **Install for All Users**.
+2. Click **Install**.
+4. Grant access to third-party web sites, and click **Continue**.
+5. When the installation is complete, click **Done**. Code Builder appears as an installed package.
 
 **See also**
 
