@@ -4,14 +4,14 @@ Salesforce Code Builder is a web-based integrated development environment that p
 
 Through Code Builder, access your favorite Salesforce languages and frameworks, such as Apex, Testing and Debuggers, SOQL, Visualforce, Aura, and Lightning Web Components. 
 
-Everything you need is already included. Code Builder is powered by Visual Studio Codespaces, and comes preinstalled with Salesforce Extensions for Visual Studio Code, Salesforce CLI, and Java SE Development Kit 11 (JDK 11). Just add your choice of source control and continuous integration systems.
+Code Builder is powered by Visual Studio Codespaces, and comes preinstalled with Salesforce Extensions for Visual Studio Code, Salesforce CLI, and Java SE Development Kit 11 (JDK 11). Just add your choice of source control and continuous integration systems.
 
 You can install Code Builder in any supported Salesforce org edition.
 
 # Launch Code Builder
 From App Launcher, find and open **Code Builder**. 
 
-If you don't see Code Builder as an option, or you see any empty screen when you launch it, contact your admin to make sure you have the correct license and permission set assigned to you.
+If you don't see Code Builder as an option, or you see an empty screen when you launch it, contact your admin to make sure you have the correct license and permission set assigned to you.
 
 # High-Level Developer Workflow
 Here is a high-level developer workflow. During the pilot, we'd like to hear feedback on any of these steps.
@@ -65,7 +65,7 @@ If you have an existing repo that's a Salesforce DX project, add the source file
 
 **Tip:** Although you can create your projects anywhere, we recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
 
-To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Pallet. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
+To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Palette. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
 
 **See also**
 
@@ -83,13 +83,13 @@ Once you create a project or clone a repo, open it to see the files and start yo
 
 **Tip:** Create browser bookmarks for your key projects so you can go directly to your favorite folders.
 
-# Authenticate an Org
+# Authorize Your Org
 
 For each workspace you create, authorize the orgs you work with using the device flow. Once your orgs are authorized, you can quickly switch between them.
 
 **Limitations for Pilot:**
 * Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
-* Log in to an org before attempting to auth to it using the device flow. The device flow fails if the org isn't currently opened because it can't identify which org to authorize.
+* Log in to an org before attempting to authorize it using the device flow. The device flow fails if the org isn't currently opened because it can't identify which org to authorize.
 * Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
 
 1. Log in to the org.
@@ -97,23 +97,25 @@ For each workspace you create, authorize the orgs you work with using the device
     2. Log in.
     3. Keep the tabs for the org open.
 2. From the Command Palette, run **SFDX: Authorize an Org**. 
-    These commands assume that you want the org to be the default username. All commands are run against the default org.
-    **Tip:** You can also run the Salesforce CLI command, force:auth:device:login, from the Terminal.
+    This command assumes that you want the org to be the default username. All commands are run against the default org.
+   
+ **Tip:** You can also run the Salesforce CLI command, force:auth:device:login, from the Terminal.
+
 3. Select a login URL option.
 4. Enter an alias for the org.
-5. Copy the device user code from the Output window. 
+5. Copy the device user code from the Terminal Output window. 
 6. Click the verification URL, then click **Open**.
 7. Paste the device user code, then click **Connect**, click **Allow**, and click **Continue**.
 
 ## Verify Your Authorized Orgs
 You can see a list of authorized orgs using either of two methods:
 
-Click the Org Picker.
+ * Click the Org Picker.
 
 
-![Click on org name in Org Picker to select an org.](https://github.com/forcedotcom/try-code-builder-feedback/blob/master/images/org-picker.png)
+    ![Click on org name in Org Picker to select an org.](https://github.com/forcedotcom/try-code-builder-feedback/blob/master/images/org-picker.png)
 
-In the Terminal, run `sfdx force:org:list`.
+* In the Terminal, run `sfdx force:org:list`.
 
 ```
 === Orgs
@@ -132,11 +134,10 @@ Are you new to VS Code or Salesforce CLI? Want to know more? Check out these Tra
 * [Develop an App with Salesforce CLI and Source Control](https://trailhead.salesforce.com/en/content/learn/projects/develop-app-with-salesforce-cli-and-source-control)
 * [Salesforce Extension for VS Code User Guide](https://developer.salesforce.com/tools/vscode/)
 * [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-[Salesforce CLI Command Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
-[Org Development Model](https://trailhead.salesforce.com/en/content/learn/modules/org-development-model)
+* [Salesforce CLI Command Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+* [Org Development Model](https://trailhead.salesforce.com/en/content/learn/modules/org-development-model)
 
 # Run Into Trouble? Got Feedback?
 
-If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, file an issue in the GitHub repo. We want to understand what features and enhancements are important to you. 
+If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, [file an issue](https://github.com/forcedotcom/try-code-builder-feedback/issues) in the GitHub repo. We want to understand what features and enhancements are important to you. 
 
-Open an issue: https://github.com/forcedotcom/try-code-builder-feedback/issues
