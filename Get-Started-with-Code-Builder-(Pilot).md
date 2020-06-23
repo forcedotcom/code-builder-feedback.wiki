@@ -87,7 +87,7 @@ Once you create a project or clone a repo, open it to see the files and start yo
 
 For each workspace you create, authorize the orgs you work with using the device flow. Once your orgs are authorized, you can quickly switch between them.
 
-**Limitations for Pilot:**
+**Pilot Limitations:**
 * Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
 * Log in to an org before attempting to authorize it using the device flow. The device flow fails if the org isn't currently opened because it can't identify which org to authorize.
 * Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
@@ -99,7 +99,7 @@ For each workspace you create, authorize the orgs you work with using the device
 2. From the Command Palette, run **SFDX: Authorize an Org**. 
     This command assumes that you want the org to be the default username. All commands are run against the default org.
    
- **Tip:** You can also run the Salesforce CLI command, force:auth:device:login, from the Terminal.
+     **Tip:** You can also run the Salesforce CLI command, `force:auth:device:login`, from the Terminal.
 
 3. Select a login URL option.
 4. Enter an alias for the org.
