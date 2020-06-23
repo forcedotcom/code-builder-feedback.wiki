@@ -13,7 +13,7 @@ From App Launcher, find and open **Code Builder**.
 
 If you don't see Code Builder as an option, or you see any empty screen when you launch it, contact your admin to make sure you have the correct license and permission set assigned to you.
 
-# High-level Developer Workflow
+# High-Level Developer Workflow
 Here is a high-level developer workflow. During the pilot, we'd like to hear feedback on any of these steps.
 
 1. Create a workspace
