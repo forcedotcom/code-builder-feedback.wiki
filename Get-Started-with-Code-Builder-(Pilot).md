@@ -135,7 +135,7 @@ Are you new to VS Code or Salesforce CLI? Want to know more? Check out these Tra
 [Salesforce CLI Command Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
 [Org Development Model](https://trailhead.salesforce.com/en/content/learn/modules/org-development-model)
 
-# Run into Trouble? Got Feedback?
+# Run Into Trouble? Got Feedback?
 
 If you encounter any issues using Code Builder, or want to provide other types of feedback, such as initial impressions or feature requests, file an issue in the GitHub repo. We want to understand what features and enhancements are important to you. 
 
