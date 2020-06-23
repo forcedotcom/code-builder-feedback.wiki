@@ -67,7 +67,7 @@ We need each developer's GitHub credentials. Send them this [survey](https://sto
 # Run Into Trouble? Got Feedback?
 If you have any problems installing or configuring Code Builder, want to provide other types of feedback, or suggest new features, you have two ways to contact us. 
 
-If you provided us with your GitHub credentials (by completing this form), enter an issue here:
+If you provided us with your GitHub credentials (by completing this [form](https://store.salesforce.com/surveys/survey/runtimeApp.app?invitationId=0Ki0M0000000Azc&surveyName=code_builder_pilot_participant_intake_form&UUID=df422b39-bc41-4747-aede-f971d3f650b7)), enter an issue here:
 
 https://github.com/forcedotcom/try-code-builder-feedback/issues
 
