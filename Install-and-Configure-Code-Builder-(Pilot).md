@@ -37,7 +37,7 @@ Create a user account for any new developers who are going to use Code Builder. 
 Salesforce Help: [View and Manage Users](https://help.salesforce.com/articleView?id=admin_users.htm)
 
 # Assign the Code Builder License to Users
-Once you create all Code Builder users in the org, you can assign the license to up to 10 Code Builder users so they can launch and use the app. If you require access to the app, assign yourself a license as well. If you'd like to submit a request for more licenses, contact `claire.bianchi@salesforce.com`.
+Assign the license to up to 10 Code Builder users so they can launch and use the app. If you require access to the app, assign yourself a license as well. If you'd like to submit a request for more licenses, contact `claire.bianchi@salesforce.com`.
 
 1. From Setup, enter `Installed Packages` in the Quick Find box, then select **Installed Packages**.
 2. Next to Code Builder, click **Manage Licenses**. 
@@ -60,7 +60,7 @@ Salesforce Help: [Manage Permission Set Assignments](https://help.salesforce.com
 # Inform Your Developers
 We need each developer's GitHub credentials. Send them this [survey](https://store.salesforce.com/surveys/survey/runtimeApp.app?invitationId=0Ki0M0000000Azc&surveyName=code_builder_pilot_participant_intake_form&UUID=df422b39-bc41-4747-aede-f971d3f650b7) so they can provide their information so we can give them access to the Code Builder repo. The repo is where developers can provide feedback and access the user documentation. This repo is private; only pilot participants and Salesforce employees have access to it.
 
-# Run into Trouble? Got Feedback?
+# Run Into Trouble? Got Feedback?
 If you have any problems installing or configuring Code Builder, want to provide other types of feedback, or suggest new features, you have two ways to contact us. 
 
 If you provided us with your GitHub credentials (by completing this form), enter an issue here:
