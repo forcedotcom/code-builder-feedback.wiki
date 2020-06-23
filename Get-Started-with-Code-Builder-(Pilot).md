@@ -33,7 +33,7 @@ Create or delete your development environments in Workspace Manager. A workspace
 3. Click **Launch**. 
 
 ## Workspace Statuses
-**Tip:** Code Builder automatically saves your work as you go. If you close Code Builder and it goes to a Suspended state, when you navigate back to those files, you'll see your files in the same state as you left.
+**Tip:** Code Builder automatically saves your work as you go. If you close Code Builder and come back, your workspace is in a Suspended state. When you launch it and navigate back to those files, you see your files in the same state as you left.
 
 | Status          | Description           |
 | -------------   |-----------------------|
