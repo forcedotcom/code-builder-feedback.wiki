@@ -63,7 +63,7 @@ A Salesforce DX project has a specific structure for organizing source, and it a
 
 If you have an existing repo that's a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
 
-**Tip:** We recommend cloning or creating your DX projects in `/root/workspace` because it appeals to our sense of structure and organization.
+**Tip:** We recommend cloning or creating your DX projects in a directory other than the default (SFDX-ENV), such as `/root/workspace`.
 
 To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Palette. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
 
