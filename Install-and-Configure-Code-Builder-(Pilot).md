@@ -8,7 +8,7 @@ Salesforce Code Builder is a second-generation (2GP) managed package that you ca
 
 # Salesforce Employees
 
-These installation and configuration steps are for customers and partners. Your org is already configured for you and you can skip these instructions.
+These installation and configuration steps are for customers and partners. Your org is already configured for you so you can skip these instructions.
 
 # High-Level Installation Workflow
 
