@@ -1,5 +1,7 @@
 Salesforce Code Builder is a second-generation (2GP) managed package that you can install in any supported Salesforce org edition. When you were invited to participate in the pilot, you received the installation URL and installation key. A user with admin privileges for the target org can install and configure Code Builder. 
 
+**Salesforce Employees:** These installation and configuration steps are for customers and partners. Your org is already configured for you and you can skip these instructions.
+
 **Available in:** Lightning Experience
 
 **Available in:** All editions except **Essentials**
