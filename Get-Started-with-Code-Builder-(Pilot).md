@@ -44,10 +44,10 @@ Create or delete your development environments in Workspace Manager. A workspace
 ## Keep Auto Save Turned On, Deploy on Save Turned Off
 **Pilot Limitation:** Keep **Auto Save** turned on, but make sure **Deploy on Save** is turned off during the pilot. 
 
-Code Builder auto-saves your work, by default, every 1000 ms. We recommended keeping Auto Save on so you don't lose any work if you step away for a bit and your workspace becomes suspended. If you turn on Deploy on Save, it would likely cause a constant state of deploying or pushing changes to your default org.  
+Code Builder auto-saves your work, by default, every 1000 ms. We recommend keeping Auto Save on so you don't lose any work if you step away for a bit and your workspace becomes suspended. If you turn on Deploy on Save, it would likely cause a constant state of deploying or pushing changes to your default org.  
 
 ## Command Palette
-The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P):
+The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P), you can use any of these methods:
 * From the keyboard: `Command+Shift+P` (Mac), `Ctrl+Shift+P` (Windows) 
 * Click **Manage** > **Command Palette**
 * From the hamburger menu, select **View** > **Command Palette** 
@@ -55,8 +55,8 @@ The Command Palette provides access to both VS Code and Salesforce Extensions fu
 ## Terminal Window
 Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
 
-* From the hamburger menu, select **View** > **Terminal**.
-* In the Output tab, select **Salesforce CLI**.
+1. From the hamburger menu, select **View** > **Terminal**.
+2. In the Output tab, select **Salesforce CLI**.
 
 # Create or Clone a Salesforce DX Project
 A Salesforce DX project has a specific structure for organizing source, and it allows you to use Salesforce Extensions for VS Code and Salesforce CLI to deploy and retrieve changes to and from development orgs and, ultimately, deploy your code to your production org. The project configuration file, `sfdx-project.json`, indicates that the directory is a Salesforce DX project. 
