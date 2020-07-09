@@ -47,7 +47,7 @@ Create or delete your development environments in Workspace Manager. A workspace
 Code Builder auto-saves your work, by default, every 1000 ms. We recommend keeping Auto Save on so you don't lose any work if you step away for a bit and your workspace becomes suspended. If you turn on Deploy on Save, it would likely cause a constant state of deploying or pushing changes to your default org.  
 
 ## Command Palette
-The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P), you can use any of these methods:
+The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P), use any of these methods:
 * From the keyboard: `Command+Shift+P` (Mac), `Ctrl+Shift+P` (Windows) 
 * Click **Manage** > **Command Palette**
 * From the hamburger menu, select **View** > **Command Palette** 
