@@ -26,7 +26,9 @@ Here is a high-level developer workflow. During the pilot, we'd like to hear fee
 8. Deploy your changes to a sandbox or production environment
 
 # Create a Workspace
-Create or delete your development environments in Workspace Manager. A workspace is a complete development environment hosted in the cloud that is already set up for you.
+Create or delete your personal development environment (workspace) in Workspace Manager. A workspace is a complete development environment hosted in the cloud that is already set up for you.
+
+**Important:** You can create only 1 workspace during pilot.
 
 1. Click **New Workspace**.
 2. Enter a unique and descriptive name that reflects the purpose of your project, then click **Create**. The status changes from `Provisioning` to `Running` once the workspace is completely created.
