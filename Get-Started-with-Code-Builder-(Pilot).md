@@ -87,7 +87,7 @@ Once you create a project or clone a repo, open it to see the files and start yo
 
 # Authorize Your Org
 
-For each workspace you create, authorize the orgs you work with using the device flow. The device flow enables you to connect to an org from your remote development environment (workspace) using a device code. Once your orgs are authorized, you can quickly switch between them.
+From your workspace, authorize the orgs you work with using the device flow. The device flow enables you to connect to an org from your remote development environment (workspace) using a device code. Once your orgs are authorized, you can quickly switch between them.
 
 **Pilot Limitations:**
 * Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
