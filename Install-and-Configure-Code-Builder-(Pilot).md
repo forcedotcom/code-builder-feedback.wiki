@@ -36,6 +36,13 @@ Developers require access to the org in which Code Builder is installed. Althoug
 
 Salesforce Help: [Set up a My Domain Subdomain](https://help.salesforce.com/articleView?id=domain_name_setup.htm)
 
+# Enable Chatter Settings
+**Pilot limitation:** Sometimes, you can't install the Code Builder package unless Chatter Settings is enabled.
+
+1. From Setup, enter `Chatter Settings` in the Quick Find box, then select **Chatter Settings**. If Chatter Settings is already enabled, skip to the next step.
+1. Click **Edit**.
+1. Under Chatter Settings, click **Enable**, then **Save**. 
+
 # Add Code Builder Users
 Create a user account for any new developers who are going to use Code Builder. If all Code Builder users already have Salesforce accounts, you can skip this step. 
 
