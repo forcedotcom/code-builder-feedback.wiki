@@ -24,7 +24,7 @@ Here's the high-level installation workflow.
 # Enable Chatter Settings
 **Pilot limitation:** Sometimes, you can't install the Code Builder package unless Chatter Settings is enabled.
 
-1. From Setup, enter `Chatter Settings` in the Quick Find box, then select **Chatter Settings**. If Chatter Settings is already enabled, skip to the next step.
+1. From Setup, enter `Chatter Settings` in the Quick Find box, then select **Chatter Settings**. If Chatter Settings is already enabled, you're ready to install the package.
 1. Click **Edit**.
 1. Under Chatter Settings, click **Enable**, then **Save**. 
 
