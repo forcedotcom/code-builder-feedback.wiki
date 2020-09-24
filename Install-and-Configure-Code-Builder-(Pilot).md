@@ -15,11 +15,18 @@ These installation and configuration steps are for our external customers. Your 
 Here's the high-level installation workflow.
 
 1. (If necessary) Set up and deploy a My Domain subdomain in the target org.
-1. Install Code Builder from the link provided in the Welcome email.
 1. (If necessary) Enable Chatter Settings.
+1. Install Code Builder from the link provided in the Welcome email.
 1. (If necessary) Add Code Builder users to the org. 
 1. Assign the license to Code Builder users.
 1. Assign the CodeBuilder permission set to all Code Builder users.
+
+# Enable Chatter Settings
+**Pilot limitation:** Sometimes, you can't install the Code Builder package unless Chatter Settings is enabled.
+
+1. From Setup, enter `Chatter Settings` in the Quick Find box, then select **Chatter Settings**. If Chatter Settings is already enabled, skip to the next step.
+1. Click **Edit**.
+1. Under Chatter Settings, click **Enable**, then **Save**. 
 
 # Install the Code Builder Package 
 
@@ -35,13 +42,6 @@ Developers require access to the org in which Code Builder is installed. Althoug
 **See also**
 
 Salesforce Help: [Set up a My Domain Subdomain](https://help.salesforce.com/articleView?id=domain_name_setup.htm)
-
-# Enable Chatter Settings
-**Pilot limitation:** Sometimes, you can't install the Code Builder package unless Chatter Settings is enabled.
-
-1. From Setup, enter `Chatter Settings` in the Quick Find box, then select **Chatter Settings**. If Chatter Settings is already enabled, skip to the next step.
-1. Click **Edit**.
-1. Under Chatter Settings, click **Enable**, then **Save**. 
 
 # Add Code Builder Users
 Create a user account for any new developers who are going to use Code Builder. If all Code Builder users already have Salesforce accounts, you can skip this step. 
