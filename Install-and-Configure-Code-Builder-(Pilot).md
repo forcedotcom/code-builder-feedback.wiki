@@ -15,10 +15,11 @@ These installation and configuration steps are for our external customers. Your 
 Here's the high-level installation workflow.
 
 1. (If necessary) Set up and deploy a My Domain subdomain in the target org.
-2. Install Code Builder from the link provided in the Welcome email.
-3. (If necessary) Add Code Builder users to the org. 
-4. Assign the license to Code Builder users.
-5. Assign the CodeBuilder permission set to all Code Builder users.
+1. Install Code Builder from the link provided in the Welcome email.
+1. (If necessary) Enable Chatter Settings.
+1. (If necessary) Add Code Builder users to the org. 
+1. Assign the license to Code Builder users.
+1. Assign the CodeBuilder permission set to all Code Builder users.
 
 # Install the Code Builder Package 
 
