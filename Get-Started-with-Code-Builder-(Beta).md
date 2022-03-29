@@ -59,7 +59,8 @@ Take a closer look at the activity bar and notice a cloud icon. This is the Org 
 **More Information**: You can find more information about the [Org Browser](https://developer.salesforce.com/tools/vscode/en/user-guide/org-browser) in the Salesforce Extension Pack documentation.
 
 
-![org_browser](https://user-images.githubusercontent.com/57969266/160671790-13f782da-b16e-4552-94e4-f72e41eaac93.jpg)
+![org_browser small](https://user-images.githubusercontent.com/57969266/160698189-009ea841-66fb-454c-a1c5-68ffc1d98ee4.jpg)
+
 
 Click Org Browser and scroll down to **Custom Objects**. The first object you see is Account. You can view the metadata of the **Account** object (and do a few more cool things, but we’ll get to those in a bit). 
 
@@ -98,6 +99,126 @@ To log into an org:
 5. You’re now connected to your org, and its name is visible in the status bar at the bottom.
 6. Once you authorize an org, we create a connected app that takes care of future authorizations so you don't have to continually log in. Just click the org’s name and then choose the previous org from the list.	
 
+# Create, Retrieve, and Deploy a Custom Field
+Let’s add a custom field to an object in our org and pull its metadata into our Code Builder project.
+
+First let’s add a custom field  – 
+
+1. From **Setup**, go to **Object Manager | Account**.
+2. Click **Fields & Relationships**.
+3. Click **New**.
+4. For data type, select **Date**, then click **Next**.
+5. Fill out the following:
+     * Field Label: Created On
+     * Field Name: createdon
+     * Description: Date of Account Creation
+6. Click Next until you save the field.
+
+Now let’s retrieve metadata for this new field –
+
+1. Return to Code Builder and click the Org Browser
+2. Scroll down to **Custom Objects** and navigate to **Account**
+3. Click the retrieve icon next to the Account component to run **SFDX: Retrieve Source from Org**
+4. From the Activity Bar, click the Explorer and navigate to `force-app/main/default/object/Account`
+Lo and behold, in the fields folder, a file named `createdon_c.field-meta.xml` contains metadata for your new custom field! The metadata is here for your reference:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+   <fullName>createdon__c</fullName>
+   <description>Date of Account Creation</description>
+   <externalId>false</externalId>
+   <label>Created On</label>
+   <required>false</required>
+   <trackFeedHistory>false</trackFeedHistory>
+   <type>Date</type>
+</CustomField>
+```
+We’ll now make a simple edit to this field and deploy our changes back to our org with a single click.
+
+Edit `createdon_c.field-meta.xm`l and change the `<required>` tag value to `true` to indicate that you want this custom field to be a required field. 
+Right click the `objects/Account` folder and click **SFDX: Deploy Source to Org** 
+After the command has successfully run, go back to your org and check details of the **Created On** custom field and confirm that it’s now a required field. 
+
+# Create and Deploy a New Lightning Web Component
+For another exercise in deploying, let’s learn how to quickly create a simple Lightning Web Component in our Code Builder project. We’ll then deploy this component to our org using a single command. Here we go:
+
+Let’s create a Lightning Web Component – 
+
+1. Press Ctrl+Shift+P (⇧⌘P) run **SFDX: Create Lightning Web Component** to create a New Lightning Web Component. 
+2. Give the component a name, say, `newCBComponent`.
+3. Press Enter to accept the default file location (`force-app/main/default/lwc`).
+4 Press Enter.
+
+Three new files are created in the `force-app/main/default/lwc/newCBComponent` folder.
+
+Update the files –
+
+1. In the HTML file, `newCBComponent.html`, copy, and paste the following code:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+   <apiVersion>54.0</apiVersion>
+   <isExposed>true</isExposed>
+   <targets>
+   <target>lightning__AppPage</target>
+   <target>lightning__RecordPage</target>
+   <target>lightning__HomePage</target>
+ </targets>
+</LightningComponentBundle>
+```
+2. In the HTML file, `newCBComponent.js`, copy, and paste the following code:
+
+```
+import { LightningElement } from 'lwc';
+
+export default class NewCBComponent extends LightningElement {
+   greeting = 'Great going learning Code Builder!';
+   changeHandler(event) {
+       this.greeting = event.target.value;
+   }
+}
+```
+3. In the HTML file, `newCBComponent.js-meta.xml`, copy, and paste the following code:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+   <apiVersion>54.0</apiVersion>
+   <isExposed>true</isExposed>
+   <targets>
+   <target>lightning__AppPage</target>
+   <target>lightning__RecordPage</target>
+   <target>lightning__HomePage</target>
+ </targets>
+</LightningComponentBundle>
+```
+4. Save all the files.
+
+Let’s deploy this new component to our org – 
+
+Right-click the `force-app/main/default/lwc/newCBComponent` folder and click **SFDX: Deploy Source to Org** 
+Your output window and shows this message:
+```
+
+=== Deployed Source
+STATE    FULL NAME       TYPE                      PROJECT PATH                                                       
+───────  ──────────────  ────────────────────────  ────────────────────────────────────────────────────────────────────
+Created  newCBComponent  LightningComponentBundle  force-app/main/default/lwc/newCBComponent/newCBComponent.html      
+Created  newCBComponent  LightningComponentBundle  force-app/main/default/lwc/newCBComponent/newCBComponent.js        
+Created  newCBComponent  LightningComponentBundle  force-app/main/default/lwc/newCBComponent/newCBComponent.js-meta.xml
+
+10:22:27.340 ended SFDX: Deploy Source to Org
+
+```
+Select **SFDX: Open Default Org** to log into your org.
+Navigate to **Setup:Lightning Components** to confirm that a new lightning component named `newCBComponent` is now available in your org. 
+Congratulations on successfully creating and deploying a new Lightning Web Component.
+
+# To Learn More
+You can take your time and use these resources to learn more about what you can do in Code Builder:
+
+*  [Visual Studio Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface) to get to know the Visual Studio code user interface )
+* [Salesforce Extensions](https://developer.salesforce.com/tools/vscode) to learn about all the powerful features of the Salesforce Extension for VS Code. 
 
 # Run Into Trouble? Got Feedback?
 
