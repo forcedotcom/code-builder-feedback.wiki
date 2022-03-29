@@ -6,136 +6,63 @@ Through Code Builder, access your favorite Salesforce languages and frameworks, 
 
 You can install Code Builder in any supported Salesforce org edition.
 
-# Launch Code Builder
-From App Launcher, find and open **Code Builder**. 
-
-If you don't see Code Builder as an option, or you see an empty screen when you launch it, contact your admin to make sure you have the correct license and permission set assigned to you.
-
-# High-Level Developer Workflow
-Here is a high-level developer workflow. During the pilot, we'd like to hear feedback on any of these steps.
-
-1. Create a workspace
-2. Create or clone a Salesforce DX project
-3. Authorize your orgs using the device flow
-4. Create a branch
-5. Create new code or update existing files
-6. Push changes to a test org
-7. Push changes to your source control system
-8. Deploy your changes to a sandbox or production environment
-
-# Create a Workspace
-Create or delete your personal development environment (workspace) in Workspace Manager. A workspace is a complete development environment hosted in the cloud that is already set up for you.
-
-**Important:** You can create only one workspace during pilot. You must delete your existing workspace before you can create another one.
-
-1. Click **New Workspace**.
-2. Enter a unique and descriptive name that reflects the purpose of your project, then click **Create**. The status changes from `Provisioning` to `Running` once the workspace is completely created.
-3. Click **Launch**. 
-
-## Workspace Statuses
-**Tip:** Code Builder automatically saves your work as you go. When you close Code Builder and come back, your workspace is in a Suspended state. If you relaunch Code Builder, you see your files in the same state as you left them.
-
-| Status          | Description           |
-| -------------   |-----------------------|
-| Provisioning    | Code Builder is creating the developer environment. You can launch it and wait for configuration to complete. |
-| Running         | The development environment is connected.      |
-| Suspended       |  The development environment is disconnected. Just launch it again to reconnect to your development environment. |
-
-## Keep Auto Save Turned On, Deploy on Save Turned Off
-**Pilot Limitation:** Keep **Auto Save** turned on, but make sure **Deploy on Save** is turned off during the pilot. 
-
-Code Builder auto-saves your work, by default, every 1000 ms. We recommend keeping Auto Save on so you don't lose any work if you step away for a bit and your workspace becomes suspended. If you turn on Deploy on Save, it would likely cause a constant state of deploying or pushing changes to your default org.  
-
-## Command Palette
-The Command Palette provides access to both VS Code and Salesforce Extensions functionality. To access it (⇧⌘P), use any of these methods:
-* From the keyboard: `Command+Shift+P` (Mac), `Ctrl+Shift+P` (Windows) 
-* Click **Manage** > **Command Palette**
-* From the hamburger menu, select **View** > **Command Palette** 
-
-## Terminal Window
-Through the Terminal, you can see output from the commands you run via the Command Palette, or you can run Salesforce CLI commands directly from the command line. 
-
-1. From the hamburger menu, select **View** > **Terminal**.
-2. In the Output tab, select **Salesforce CLI**.
-
-# Create or Clone a Salesforce DX Project
-A Salesforce DX project has a specific structure for organizing source, and it allows you to use Salesforce Extensions for VS Code and Salesforce CLI to deploy and retrieve changes to and from development orgs and, ultimately, deploy your code to your production org. The project configuration file, `sfdx-project.json`, indicates that the directory is a Salesforce DX project. 
-
-If you have an existing repo that's a Salesforce DX project, add the source files to your workspace by cloning the repo, or create a new DX project as a starting point.
-
-**Tip:** We recommend cloning or creating your DX projects in a directory other than the default (SFDX-ENV), such as `/root/workspace`.
-
-To create a basic project from a template for use with org-based development run **SFDX: Create Project with Manifest** from the Command Palette. The [Create a Project from a Manifest](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models/#create-project-with-manifest) instructions give you a good basic starting place.
-
-**See also**
-
-* Salesforce DX Developer Guide: [Project Setup](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_workspace_setup.htm)
-* [Salesforce Extensions for VS Code User Guide](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models)
-
-# Open the Project
-Once you create a project or clone a repo, open it to see the files and start your work.
-
-1. From the hamburger menu, select **File** > **Open**.
-2. Indicate the path to the project.
-3. Select the project and click `Enter/Return` (not `OK`).
-
-**Pilot Limitation:** If you select OK, the project doesn't always open the first time and requires multiple attempts. 
-
-**Tip:** Create browser bookmarks for your key projects so you can go directly to your favorite folders.
-
-# Authorize Your Org
-
-From your workspace, authorize the orgs you work with using the device flow. The device flow enables you to connect to an org from your remote development environment (workspace) using a device code. Once your orgs are authorized, you can quickly switch between them.
-
-**Pilot Limitations:**
-* Don't authorize a Trailhead Playground. Instead, use a Developer Edition org.
-* Log in to an org before attempting to authorize it using the device flow. The device flow fails if the org isn't currently opened because it can't identify which org to authorize.
-* Because you don't specifically select the org to authorize when using the device flow, close any other orgs for which you don't want to auth.
-
-1. Log in to the org.
-    1. Open a new tab in the Code Builder browser window, and indicate the appropriate login URL: `login.salesforce.com` or `test.salesforce.com`.
-    2. Log in.
-    3. Keep the tabs for the org open.
-2. From the Command Palette, run **SFDX: Authorize an Org**. 
-    This command sets the authenticated org as the default username that all commands run against.
- 
-     **Tip:** You can also run the Salesforce CLI command, `force:auth:device:login`, from the Terminal.
-
-3. Select a login URL option.
-4. Enter an alias for the org.
-5. Copy the device user code from the Terminal Output window. 
-6. Click the verification URL, then click **Open**.
-7. Paste the device user code, then click **Connect**, click **Allow**, and click **Continue**.
-
-## Verify Your Authorized Orgs
-You can see a list of authorized orgs using either of two methods:
-
- * Click the Org Picker.
+# Don’t Forget to Save Your Work
+Working in the cloud has its advantages. There are some differences though. Unlike working on a desktop where you save your files to a local machine, you must either deploy your changes to your org, or commit them to source control to save your work. Remember to do this before you close the Code Builder tab on your browser so you don’t lose your work.
 
 
-    ![Click on org name in Org Picker to select an org.](https://github.com/forcedotcom/try-code-builder-feedback/blob/main/images/org-picker.png)
+# Important Considerations for Code Builder Beta
+We have capped usage for beta at 20 hours for a maximum of 30  days. We highly recommend that you save your work and close the browser tab that is running Code Builder to stop the usage clock when you aren’t using Code Builder. 
 
-* In the Terminal, run `sfdx force:org:list`.
 
-```
-=== Orgs
-     ALIAS  USERNAME                              ORG ID              CONNECTED STATUS
-───  ─────  ────────────────────────────────────  ──────────────────  ────────────────
-(D)         my-dev-hub@force.com                  00DB0000000c7jiMAA  Connected
-     de1    my-dev-org@de1.com                    00D3h000004aBtBEAU  Connected
-(U)  de2    my-dev-org@de2.com                    00D3h000004aEs9EAE  Connected
-```
+# Let’s Get Started
+In this guide we’ll introduce you to the Code Builder user interface, and walk you through achieving a couple of simple development tasks using Code Builder. To get started you’ll do the following:
+1. Create a Code Builder Environment.
+2. Create a Salesforce DX project.
+3. Connect to your Org by logging in.
+4. Now you’re ready to use Code Builder.
 
-## New to Salesforce Developer Tools?
+# Connect to Your Dev Environment
+1. From the App Launcher, find and open **Code Builder**.
+(If you don't see Code Builder as an option, or you see an empty screen when you launch it, contact your admin to make sure you have the correct license and permission set assigned to you.)
+2. Start setting up your Code Builder environment. Click “Get Started”.
+3. Click “New Project to create a new Salesforce DX project.
+4. Give your project a name and choose “Standard” for project type.
 
-Are you new to VS Code or Salesforce CLI? Want to know more? Check out these Trailhead modules and user guides.
+Following steps involve connecting an Org to your Code Builder environment. You can choose to connect to a Salesforce Org or a Sandbox Org (`test.salesforce.com`).
 
-* [Quick Start: Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-vscode-salesforce)
-* [Develop an App with Salesforce CLI and Source Control](https://trailhead.salesforce.com/en/content/learn/projects/develop-app-with-salesforce-cli-and-source-control)
-* [Salesforce Extension for VS Code User Guide](https://developer.salesforce.com/tools/vscode/)
-* [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-* [Salesforce CLI Command Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
-* [Org Development Model](https://trailhead.salesforce.com/en/content/learn/modules/org-development-model)
+1. Go through the standard Salesforce login rituals and give Code Builder access to your org. Click **Allow**.
+2. After you’ve successfully connected to your org, click **Next**.
+3. Choose an alias (nickname) for your org. If you work on many orgs, make sure the nickname helps you identify the org quickly in the future. 
+4. Your new Code Builder environment is now available on your dashboard.
+5. Click **Launch** to launch Code Builder in a new tab. 
+6. Now sit back and relax for a few minutes while Code Builder creates and configures your workspace. Code Builder might take a minute (well, currently  x-y minutes) to start up when it initially sets up.
+
+**Tip**: Once you have created your Code Builder environment, just Launch your Code Builder environment from the dashboard at any time, or bookmark it for fast access.
+
+# Let's Take A Quick Tour
+You’re now in your developer environment in Code Builder. Code Builder has VS Code’s rich IDE plus it gives you easy access to cool Salesforce development-specific tools through the Salesforce extension pack. Let’s take a quick tour and get to know the lay of the land. Your screen looks something like this:
+
+
+![code_builder_ui](https://user-images.githubusercontent.com/57969266/160668797-40aa00b7-c672-481c-8b3d-3a80305b33de.jpg)
+
+The Code Builder user interface is divided into five main areas.
+
+**Activity Bar**: Located on the left-hand side and it contains iconic buttons to switch between different views. For instance, the Explorer view is active in the above picture.
+**Side Bar**: Contains different views like the Explorer to assist you while working on your project. For example, you can see the Explorer view active in the above image which lists the files in a file structure of your project.
+**Editors**: The main areas to edit your files. You can open as many editors as you like side by side, vertically and horizontally.
+**Panel**: Shows output or debug information, errors and warnings, or an integrated terminal. You can choose the output you want to display.
+**Status Bar**: Shows information about the opened project and the files you’re editing. This is where you can also see the org you’re working against. 
+
+# Get To Know Your Org – Use the Org Browser
+Take a closer look at the activity bar and notice a cloud icon. This is the Org Browser. It’s a part of the Salesforce Extension Pack. It helps you browse and retrieve metadata from your org without having to use a manifest file. The Org Browser is available only in non source-tracked orgs such as sandboxes or developer edition orgs. You can retrieve the metadata source into your local project. 
+
+**More Information**: You can find more information about the [Org Browser](https://developer.salesforce.com/tools/vscode/en/user-guide/org-browser) in the Salesforce Extension Pack documentation.
+
+
+![org_browser](https://user-images.githubusercontent.com/57969266/160671790-13f782da-b16e-4552-94e4-f72e41eaac93.jpg)
+
+Click Org Browser and scroll down to **Custom Objects**. The first object you see is Account. You can view the metadata of the **Account** object (and do a few more cool things, but we’ll get to those in a bit). 
+
 
 # Run Into Trouble? Got Feedback?
 
