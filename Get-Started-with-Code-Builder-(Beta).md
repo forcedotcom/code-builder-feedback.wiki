@@ -6,12 +6,11 @@ Through Code Builder, access your favorite Salesforce languages and frameworks, 
 
 You can install Code Builder in any supported Salesforce org edition.
 
-# Don’t Forget to Save Your Work
-Working in the cloud has its advantages. There are some differences though. Unlike working on a desktop where you save your files to a local machine, you must either deploy your changes to your org, or commit them to source control to save your work. Remember to do this before you close the Code Builder tab on your browser so you don’t lose your work.
-
-
 # Important Considerations for Code Builder Beta
-We have capped usage for beta at 20 hours for a maximum of 30  days. We highly recommend that you save your work and close the browser tab that is running Code Builder to stop the usage clock when you aren’t using Code Builder. 
+We have capped usage for beta at 20 hours for a maximum of 30 days. We highly recommend that you save your work and close the browser tab that is running Code Builder to stop the usage clock when you aren’t using Code Builder.
+
+## Don’t Forget to Save Your Work
+Working in the cloud has its advantages. There are some differences though. Unlike working on a desktop where you save your files to a local machine, you must either deploy your changes to your org, or commit them to source control to save your work. Remember to do this before you close the Code Builder tab on your browser so you don’t lose your work.
 
 
 # Let’s Get Started
