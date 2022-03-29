@@ -10,7 +10,7 @@ You can install Code Builder in any supported Salesforce org edition.
 We have capped usage for beta at 20 hours for a maximum of 30 days. We highly recommend that you save your work and close the browser tab that is running Code Builder to stop the usage clock when you aren’t using Code Builder.
 
 ## Don’t Forget to Save Your Work
-Working in the cloud has its advantages. There are some differences though. Unlike working on a desktop where you save your files to a local machine, you must either deploy your changes to your org, or commit them to source control to save your work. Remember to do this before you close the Code Builder tab on your browser so you don’t lose your work.
+Working in the cloud has its advantages. There are some differences though. Unlike working on a desktop where you save your files to a local machine, you must either deploy your changes to your org, or commit them to source control to save your work. Remember to do this before you close the Code Builder tab on your browser so you don’t lose your work.  Throughout the beta, Code Builder environments could be deleted.  All beta environments will be removed before GA.
 
 
 # Let’s Get Started
@@ -27,7 +27,7 @@ In this guide we’ll introduce you to the Code Builder user interface, and walk
 3. Click “New Project to create a new Salesforce DX project.
 4. Give your project a name and choose “Standard” for project type.
 
-Following steps involve connecting an Org to your Code Builder environment. You can choose to connect to a Salesforce Org or a Sandbox Org (`test.salesforce.com`).
+Following steps involve connecting an Org to your Code Builder environment. You can choose to connect to a Salesforce Org (`login.salesforce.com`) or a Sandbox Org (`test.salesforce.com`).
 
 1. Go through the standard Salesforce login rituals and give Code Builder access to your org. Click **Allow**.
 2. After you’ve successfully connected to your org, click **Next**.
@@ -216,7 +216,7 @@ Congratulations on successfully creating and deploying a new Lightning Web Compo
 # To Learn More
 You can take your time and use these resources to learn more about what you can do in Code Builder:
 
-*  [Visual Studio Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface) to get to know the Visual Studio code user interface )
+*  [Visual Studio Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface) to get to know the Visual Studio code user interface 
 * [Salesforce Extensions](https://developer.salesforce.com/tools/vscode) to learn about all the powerful features of the Salesforce Extension for VS Code. 
 
 # Run Into Trouble? Got Feedback?
