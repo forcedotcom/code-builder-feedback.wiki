@@ -5,6 +5,8 @@ Salesforce Code Builder is a second-generation (2GP) managed package that you ca
 
 # Install the Code Builder Managed Package (for Blitz)
 
+Before you install, make sure you have enabled **Unlocked Packages and Second-Generation Managed Packages** in your Dev Hub.
+
 1. Click the install [link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008nwJuAAI)
 2. Log into the org in which you want to install Code Builder.
 3. Check Acknowledge and click **Install**.
