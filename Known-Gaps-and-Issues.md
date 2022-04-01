@@ -1,7 +1,10 @@
-This page contains known gaps and issues.
+This page contains known gaps and issues for the Code Builder beta.
 
 ### No marketplace
-There is no marketplace exposed for Code Builder beta.  The full Salesforce extension pack and other community extensions are preloaded for you. Additional extensions can't be installed at this time.
+There is no marketplace exposed for Code Builder beta.  The full Salesforce extension pack and other community extensions are preloaded for you. 
+
+### Welcome to Code Builder page seems incomplete
+You're right, it isn't quite done yet!  We welcome feedback on what's there, but know there's missing content and some links to resources don't go anywhere yet.  
 
 ### LWC Local Development doesn't not work (including Mobile Preview)
 You will see an error when trying to use a `Preview component...` command.  Workaround: Deploy to the org to view the component
