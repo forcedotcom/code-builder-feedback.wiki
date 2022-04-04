@@ -4,13 +4,16 @@ This page contains known gaps and issues for the Code Builder beta.
 There is no marketplace exposed for Code Builder beta.  The full Salesforce extension pack and other community extensions are preloaded for you. 
 
 ### Welcome to Code Builder page seems incomplete
-You're right, it isn't quite done yet!  We welcome feedback on what's there, but know there's missing content and some links to resources don't go anywhere yet.  
+You're right, it isn't quite done yet!  We welcome feedback on what's there, but there's missing content and some links to resources don't go anywhere yet.  
 
 ### LWC Local Development doesn't not work (including Mobile Preview)
 You will see an error when trying to use a `Preview component...` command.  Workaround: Deploy to the org to view the component
 
-### Functions - Typescript & Javascript only for beta
-Functions tooling is available for Typescript or Javascript at this time.  Workaround to write a Function in Java, check out our extensions on VS Code.
+### CLI autocomplete isn't working
+
+
+### Functions - Typescript & Javascript only for now
+Functions tooling is available for Typescript or Javascript at this time.
 
 ### Can't import an existing project using a GitHub SSH URL
 
