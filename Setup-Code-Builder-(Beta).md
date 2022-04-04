@@ -20,3 +20,5 @@ Before you install, make sure you have enabled **Unlocked Packages and Second-Ge
 5. Click **Done** when installation is Complete.
 6. Select **Code Builder(Beta)** from the App Launcher to launch Code Builder.
 
+
+Dive in to Code Builder with our [Getting Started guide](https://github.com/forcedotcom/try-code-builder-feedback/wiki/Get-Started-with-Code-Builder-(Beta))!
