@@ -11,6 +11,8 @@ You will see an error when trying to use a `Preview component...` command.  Work
 
 ### CLI autocomplete isn't working
 
+### GitHub public repos failed to clone
+Private repos are working, public are not.  If you use a public repo, it will appear to success as you set it up through Code Builder dashboard.  However, upon landing in Code Builder, you will not see your project and will see an error.
 
 ### Functions - Typescript & Javascript only for now
 Functions tooling is available for Typescript or Javascript at this time.
