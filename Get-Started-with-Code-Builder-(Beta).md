@@ -155,16 +155,10 @@ Update the files –
 1. In the HTML file, `newCBComponent.html`, copy, and paste the following code:
 
 ```
-<?xml version="1.0" encoding="UTF-8"?>
-<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
-   <apiVersion>54.0</apiVersion>
-   <isExposed>true</isExposed>
-   <targets>
-   <target>lightning__AppPage</target>
-   <target>lightning__RecordPage</target>
-   <target>lightning__HomePage</target>
- </targets>
-</LightningComponentBundle>
+<template>
+    <p>Hello, {greeting}!</p>
+    <lightning-input label="Name" value={greeting} onchange={handleChange}></lightning-input>
+</template>
 ```
 2. In the HTML file, `newCBComponent.js`, copy, and paste the following code:
 
