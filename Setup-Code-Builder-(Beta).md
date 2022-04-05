@@ -18,7 +18,17 @@ Before you install, make sure you have enabled **Unlocked Packages and Second-Ge
 <img width="642" alt="grant_access" src="https://user-images.githubusercontent.com/57969266/160906119-66b85a72-b3b2-4168-ae49-2a0b9070de95.png">
 
 5. Click **Done** when installation is Complete.
-6. Select **Code Builder(Beta)** from the App Launcher to launch Code Builder.
 
+# Assign Permissions
+As an admin, assign permissions to users who will use Code Builder:
+
+1. From Setup, enter Permission in the Quick Find box, then select **Permission Sets**.
+2. Select **CodeBuilder**.
+3. Click **Manage Assignments** 
+4. Click **Add Assignments**.
+5. Select the checkboxes next to the names of the users you want assigned to the permission set, and click **Assign**.
+
+
+Your users can now go to the App Launcher and launch **Code Builder(Beta)**.
 
 Dive in to Code Builder with our [Getting Started guide](https://github.com/forcedotcom/try-code-builder-feedback/wiki/Get-Started-with-Code-Builder-(Beta))!
