@@ -1,5 +1,9 @@
 This page contains known gaps and issues for the Code Builder beta.
 
+### My Domain and Authorizing an Org
+If you install Code Builder in an app with myDomain enabled, there is a bug in the `Authorize an Org` workflow that will likely prevent you from authorizing additional orgs.  Workaround is to install the Code Builder app in an Org without MyDomain enabled.  Once launched, you can authorize additional orgs (even if those orgs use MyDomain)
+
+
 ### No marketplace
 There is no marketplace exposed for Code Builder beta.  The full Salesforce extension pack and other community extensions are preloaded for you. 
 
