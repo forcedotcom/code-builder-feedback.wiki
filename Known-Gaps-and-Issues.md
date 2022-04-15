@@ -1,7 +1,9 @@
 This page contains known gaps and issues for the Code Builder beta.
 
 ### My Domain and Authorizing an Org
-If you install Code Builder in an app with myDomain enabled, there is a bug in the `Authorize an Org` workflow that will likely prevent you from authorizing additional orgs.  Workaround is to install the Code Builder app in an Org without MyDomain enabled.  Once launched, you can authorize additional orgs (even if those orgs use MyDomain)
+If you install Code Builder in an app with myDomain enabled, there is a bug in the `Authorize an Org` workflow that will likely prevent you from authorizing additional orgs.  The login screen is mapped to the myDomain and credentials for any org on a different domain are rejected.  Workarounds are:
+* Install the Code Builder app in an Org without MyDomain enabled.  Once launched, you can authorize additional orgs (even if those orgs use MyDomain)
+* When authorizing the org, open a private or incognito window to execute the authorization.  It will complete without issue, regardless of whether myDomain is in use.
 
 
 ### No marketplace
