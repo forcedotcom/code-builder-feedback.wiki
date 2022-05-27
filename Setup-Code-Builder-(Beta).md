@@ -8,8 +8,8 @@ Salesforce Code Builder is a second-generation (2GP) managed package that you ca
 Before you install, make sure you have enabled **Unlocked Packages and Second-Generation Managed Packages** in your Dev Hub.
 
 1. [Go to the AppExchange listing](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N4V00000HddeKUAR) to accept the Terms & Conditions and get the package.  
-2. Log into the org in which you want to install Code Builder.
-3. Check Acknowledge and click **Install**.
+2. Log into the org where you want Code Builder.
+3. Click **Get It Now** and follow the prompts.
 
 <img width="500" alt="install_button" src="https://user-images.githubusercontent.com/57969266/160905694-288cfd10-7cf9-4263-8e73-47a8181d68da.png">
 
