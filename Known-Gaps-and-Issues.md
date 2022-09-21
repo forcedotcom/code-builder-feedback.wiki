@@ -10,7 +10,7 @@ If you install Code Builder in an app with myDomain enabled, there is a bug in t
 There is no marketplace exposed for Code Builder beta.  The full Salesforce extension pack and other community extensions are preloaded for you.  
 
 ### Getting an LWC Exception error from Code Builder Dashboard
-This happens in orgs where LWS is enabled. The only workaround at this time is to disable LWS or use a Trailhead Playground org or [Developer Edition Orgs](https://developer.salesforce.com/signup) to try our Code Builder. The Code Builder team is working towards an LWS-compliant solution.  ([example issue](https://github.com/forcedotcom/try-code-builder-feedback/issues/148))
+This happens in orgs where LWS is enabled. The only workaround at this time is to disable LWS or use a Trailhead Playground org or [Developer Edition Orgs](https://developer.salesforce.com/signup) to try out Code Builder. The Code Builder team is working towards an LWS-compliant solution.  ([example issue](https://github.com/forcedotcom/try-code-builder-feedback/issues/148))
 
 
 ### LWC Local Development doesn't not work (including Mobile Preview)
