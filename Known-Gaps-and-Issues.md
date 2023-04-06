@@ -1,6 +1,6 @@
 This page contains known gaps and issues for the Code Builder beta.
 
-### Bookmarked URL
+### Bookmarked URL error
 If you bookmarked the URL to your Code Builder environment before early April, the link may stop working and give you an error.  To resolve this, go back to Code Builder Dashboard and re-launch your environment.  Once launched, updated the URL to the one you see.  Your environment should still be as you left it - just with a different URL.  This is a part of our work on the path to GA.
 
 ### My Domain and Authorizing an Org
