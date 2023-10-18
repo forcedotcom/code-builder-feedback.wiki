@@ -1,7 +1,7 @@
 This page contains known gaps for Code Builder.
 
-### LWC Local Development doesn't not work (including Mobile Preview)
-You will see an error when trying to use a `Preview component...` command.  Workaround: Deploy to the org to view the component
+### Loading can take a little bit
+When you create a new Code Builder environment or return to one, you'll see a loading page and then the tooling activating once inside Code Builder.  Behind the scenes, Code Builder is getting your environment ready and preloading and/or updating tooling for you.  At some points while that's happening, you might not see any feedback on screen. When you first create an environment, you'll know everything's ready to go when you see "Welcome to Salesforce Code Builder".
 
 ### CLI autocomplete isn't available
 
