@@ -1,16 +1,9 @@
-This page contains known gaps and issues for the Code Builder beta.
-
-### Bookmarked URL error
-If you bookmarked the URL to your Code Builder environment before early April, the link may stop working and give you an error.  To resolve this, go back to Code Builder Dashboard and re-launch your environment.  Once launched, updated the URL to the one you see.  Your environment should still be as you left it - just with a different URL.  This is a part of our work on the path to GA.
-
+This page contains known gaps for the Code Builder.
 
 ### LWC Local Development doesn't not work (including Mobile Preview)
 You will see an error when trying to use a `Preview component...` command.  Workaround: Deploy to the org to view the component
 
 ### CLI autocomplete isn't available
-
-### Functions - Typescript & Javascript only
-Functions tooling is available for Typescript or Javascript at this time.
 
 ### Can't import an existing project using a GitHub SSH URL
 
