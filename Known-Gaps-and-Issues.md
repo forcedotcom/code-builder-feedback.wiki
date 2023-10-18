@@ -1,4 +1,4 @@
-This page contains known gaps for the Code Builder.
+This page contains known gaps for Code Builder.
 
 ### LWC Local Development doesn't not work (including Mobile Preview)
 You will see an error when trying to use a `Preview component...` command.  Workaround: Deploy to the org to view the component
