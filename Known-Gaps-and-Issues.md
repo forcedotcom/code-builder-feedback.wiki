@@ -1,4 +1,19 @@
-This page contains known gaps for Code Builder.
+This page contains known gaps and issues for Code Builder.
+
+### OAUTH_APPROVAL_ERROR_GENERIC Authentication Error
+If you use the `SFDX: Authorize an Org` Command Palette option in Code Builder, you get an OAUTH_APPROVAL_ERROR_GENERIC error. This error was first reported on July 26, 2024 and a fix is scheduled to be released to customers in Summer ’24 Patch 17 (250.17) on Aug 14, 2024.
+
+This error affects all Code Builder customers.
+
+**Workaround:** Connect to your org from Code Builder using the Salesforce CLI in the terminal of VS Code instead of through the Command Palette. 
+
+Execute this Salesforce CLI command in Code Builder's Terminal after you replace <ORG_ALIAS> with your choice of alias name.
+```bash
+sf org login device --alias <ORG_ALIAS> --set-default
+```
+Follow the **"Action Required!"** instructions from the CLI output by entering the listed code after you navigate to the verification URL. You may need to open the verification URL in an incognito window or in a different browser. If you're already logged into an org, Code Builder authorizes that org. Otherwise, Code Builder will prompt you to log into an org.
+
+
 
 ### Loading can take a little bit
 When you create a new Code Builder environment or return to one, you'll see a loading page and then the tooling activating once inside Code Builder.  Behind the scenes, Code Builder is getting your environment ready and preloading and/or updating tooling for you.  At some points while that's happening, you might not see any feedback on screen. When you first create an environment, you'll know everything's ready to go when you see "Welcome to Salesforce Code Builder".
