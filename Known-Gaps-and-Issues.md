@@ -1,27 +1,10 @@
 This page contains known gaps and issues for Code Builder.
 
-### OAUTH_APPROVAL_ERROR_GENERIC Authentication Error
-If you use the `SFDX: Authorize an Org` Command Palette option in Code Builder, you get an OAUTH_APPROVAL_ERROR_GENERIC error. This error was first reported on July 26, 2024 and a fix is scheduled to be released to customers in Summer ’24 Patch 17 (250.17) on Aug 14, 2024.
-
-This error affects all Code Builder customers.
-
-**Workaround:** Connect to your org from Code Builder using the Salesforce CLI in the terminal of VS Code instead of through the Command Palette. 
-
-Execute this Salesforce CLI command in Code Builder's Terminal after you replace <ORG_ALIAS> with your choice of alias name.
-```bash
-sf org login device --alias <ORG_ALIAS> --set-default
-```
-Follow the **"Action Required!"** instructions from the CLI output by entering the listed code after you navigate to the verification URL. You may need to open the verification URL in an incognito window or in a different browser. If you're already logged into an org, Code Builder authorizes that org. Otherwise, Code Builder will prompt you to log into an org.
-
-
-
 ### Loading can take a little bit
 When you create a new Code Builder environment or return to one, you'll see a loading page and then the tooling activating once inside Code Builder.  Behind the scenes, Code Builder is getting your environment ready and preloading and/or updating tooling for you.  At some points while that's happening, you might not see any feedback on screen. When you first create an environment, you'll know everything's ready to go when you see "Welcome to Salesforce Code Builder".
 
 ### IP restricted orgs
 When you authorize to an IP-restricted org from Code Builder, you will get an error because the IP range for Code Builder can vary. While you can add the Code Builder environment's outbound IP to your allow list, there are important caveats to consider: 1) it's not a static IP and will change in the future, so this isn't a one-time workaround and 2) that outbound IP could be used by any other environments. With those caveats in mind, if you want to find your Code Builder environment's current outbound IP, you can open the Terminal in the environment run `curl https://ifconfig.me` and your IP will be displayed. If the IP address changes, you will need to repeat these steps to adjust your IP allow list.
-
-### CLI autocomplete isn't available
 
 ### Can't import an existing project using a GitHub SSH URL
 
@@ -33,6 +16,22 @@ In the terminal in Code Builder, clone your project from GitHub. Click the hambu
 
 When you import an existing GitHub project, Code Builder clones the project into the environment you create. If the project is in a private repository, Code Builder can obtain a GitHub token on your behalf in order to access the repository. Code Builder is able to do this because it is a trusted authentication application for GitHub, However, if your organization uses GitHub Enterprise, the on-premises version of GitHub, Code Builder is not known to your GitHub server, and therefore cannot obtain a token on your behalf. 
 To use GitHub Enterprise with Code Builder, create a new project from scratch using the empty template, just to get you into your new environment. When you reach your new environment, use the terminal to configure git credentials (https://git-scm.com/docs/gitcredentials) to your GitHub Enterprise server. Clone your project, and use the File menu to open your project folder in the Code Builder environment.
+
+### RESOLVED: OAUTH_APPROVAL_ERROR_GENERIC Authentication Error
+If you use the `SFDX: Authorize an Org` Command Palette option in Code Builder, you got an OAUTH_APPROVAL_ERROR_GENERIC error. This error was first reported on July 26, 2024 and a fix was released to customers in Summer ’24 Patch 17 (250.17) on Aug 14, 2024.
+
+This error affected all Code Builder customers.
+
+**Workaround:** Connect to your org from Code Builder using the Salesforce CLI in the terminal of VS Code instead of through the Command Palette. 
+
+Execute this Salesforce CLI command in Code Builder's Terminal after you replace <ORG_ALIAS> with your choice of alias name.
+```bash
+sf org login device --alias <ORG_ALIAS> --set-default
+```
+Follow the **"Action Required!"** instructions from the CLI output by entering the listed code after you navigate to the verification URL. You may need to open the verification URL in an incognito window or in a different browser. If you're already logged into an org, Code Builder authorizes that org. Otherwise, Code Builder will prompt you to log into an org.
+
+
+
 
 
 
