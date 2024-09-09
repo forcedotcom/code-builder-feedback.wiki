@@ -1,5 +1,10 @@
 This page contains known gaps and issues for Code Builder.
 
+### Einstein for Developers not working in Code Builder
+Einstein for Developers functionality fails in a Code Builder environment. This issue is a regression that was introduced in late August 2024 due to org authentication changes.
+
+For a workaround and latest details, see [this known issue](https://github.com/forcedotcom/Einstein-GPT-for-Developers/issues/93) in the Einstein for Developers GitHub repo.
+
 ### Loading can take a little bit
 When you create a new Code Builder environment or return to one, you'll see a loading page and then the tooling activating once inside Code Builder.  Behind the scenes, Code Builder is getting your environment ready and preloading and/or updating tooling for you.  At some points while that's happening, you might not see any feedback on screen. When you first create an environment, you'll know everything's ready to go when you see "Welcome to Salesforce Code Builder".
 
