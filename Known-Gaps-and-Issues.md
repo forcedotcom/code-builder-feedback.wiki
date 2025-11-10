@@ -36,6 +36,28 @@ sf org login device --alias <ORG_ALIAS> --set-default
 Follow the **"Action Required!"** instructions from the CLI output by entering the listed code after you navigate to the verification URL. You may need to open the verification URL in an incognito window or in a different browser. If you're already logged into an org, Code Builder authorizes that org. Otherwise, Code Builder will prompt you to log into an org.
 
 
+### Code Builder OAuth Authentication Failures Due to Connected App Policy Changes
+
+**Issue**: Users experience OAuth authentication failures when trying to authorize orgs in Code Builder, encountering either `OAUTH_APPROVAL_ERROR_GENERIC` or `invalid_grant: restricted IP` errors.
+
+**Root Cause**: Recent Salesforce policy changes now block uninstalled connected apps by default and enforce stricter IP restrictions through device activation requirements. Code Builder uses dynamic public IPs that may not be included in users' configured IP ranges.
+
+**Symptoms**:
+- Browser displays OAUTH_APPROVAL_ERROR_GENERIC with URL parameters showing `error=invalid_client&error_description=app+must+be+installed+into+org`.
+- OAuth flow fails with `invalid_grant: restricted IP` error.
+- Users unable to complete org authorization in Code Builder.
+
+**Workarounds**:
+1. For the `"app must be installed"` error, follow the guidance in [Prepare for Connected App Usage Restrictions Change](https://help.salesforce.com/s/articleView?id=005132365&type=1&utm_source=techcomms&utm_medium=email&utm_campaign=FY26_Core_4013001)
+2. For IP restriction errors: Add Code Builder's IP ranges to your org's trusted IP ranges or profile-level login IP ranges (note that Code Builder uses dynamic IPs, making this challenging)
+
+**Status**: Engineering teams are working on adding the Code Builder connected app to Salesforce's trusted allowlist for internal connected apps, which should resolve the installation requirement. IP egress standardization is in the infrastructure backlog.
+
+**Related Issues**:
+
+**CLI issue**: [GitHub Issue #3368](https://github.com/forcedotcom/cli/issues/3368)
+
+**Salesforce Help**: [Device Activation Changes](https://help.salesforce.com/s/articleView?id=005220394&type=1): Users experience OAuth authentication failures when trying to authorize orgs in Code Builder, encountering either OAUTH_APPROVAL_ERROR_GENERIC or invalid_grant: restricted IP errors.
 
 
 
