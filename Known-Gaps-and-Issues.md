@@ -1,8 +1,5 @@
 This page contains known gaps and issues for Agentforce Vibes IDE
 
-### Agentforce Vibes extension not working in the IDE. 
-Einstein for Developers functionality fails in a Agentforce Vibes IDE environment. This issue is a regression that was introduced in late August 2024 due to org authentication changes.
-
 For a workaround and latest details, see [this known issue](https://github.com/forcedotcom/Einstein-GPT-for-Developers/issues/93) in the Agentforce Vibes extensions GitHub repo.
 
 ### Loading can take a little bit
